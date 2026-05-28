@@ -11,7 +11,7 @@ from IPython.display import Image, display
 import os
 
 # Set your Gemini API key
-os.environ["GEMINI_API_KEY"] = "AIzaSyCsu4_wS3-0BynFmLN_9p56lUMgSeogayI"
+os.environ["GEMINI_API_KEY"] = ""
 
 # ============ INITIALIZAION ============
 # CREATE MODEL OBJECT (not string)
